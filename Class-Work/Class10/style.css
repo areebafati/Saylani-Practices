@@ -1,0 +1,9 @@
+/* external */
+body {
+    background-color: rgb(236, 93, 148);
+}
+
+h1,h2,h3{
+    color: rgb(9, 9, 82);
+    font-style: arial;
+}

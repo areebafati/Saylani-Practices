@@ -1,0 +1,16 @@
+.paragraph{
+    color: red;
+}
+
+#para{
+    color: blue;
+}
+
+
+span{
+    font-size: 50px;
+}
+
+.form-inputs{
+    display: flex;
+}
